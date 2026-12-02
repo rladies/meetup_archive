@@ -55,9 +55,9 @@
       "thumbUrl": "https://secure.meetupstatic.com/photos/event/e/7/1/a/thumb_536999162.jpeg"
     },
     "rsvps": {
-      "yesCount": 6,
+      "yesCount": 7,
       "waitlistCount": 0,
-      "totalCount": 6
+      "totalCount": 7
     },
     "venues": [
       {
@@ -135,9 +135,9 @@
     "eventUrl": "https://www.meetup.com/rladies-philly/events/317373503/",
     "featuredEventPhoto": {},
     "rsvps": {
-      "yesCount": 10,
+      "yesCount": 12,
       "waitlistCount": 0,
-      "totalCount": 10
+      "totalCount": 12
     },
     "venues": [
       {
@@ -163,7 +163,7 @@
     "id": "317459437",
     "title": "set.seed(2027):  R, IA y comunidad para construir lo que viene",
     "description": "¿Y si terminamos el año compartiendo ideas, conectando comunidades y explorando nuevas formas de programar?\n\nTe invitamos a un encuentro presencial de RLadies Buenos Aires, R en Buenos Aires y el Núcleo de Innovación Social (NIS) para conocer nuestras iniciativas, descubrir oportunidades de participación y conversar sobre el impacto de la inteligencia artificial generativa en la ciencia de datos y la investigación.\n\nLa actividad contará con una charla central de María Nanton, especialista en Data Mining y científica de datos, sobre inteligencia artificial generativa y vibe coding en investigación y desarrollo, con aplicaciones en el ecosistema R.\n\nLa IA generativa está transformando la manera en que desarrollamos software, analizamos datos y construimos herramientas. Pero, además de las posibilidades que abre, también plantea preguntas sobre la calidad del código, el manejo de información sensible y la sostenibilidad de las soluciones que generamos.\n\nA lo largo del encuentro vas a:\n\n* Conocer las comunidades de R y el NIS: qué hacemos, cómo participar y qué oportunidades existen para aprender, colaborar y contribuir a proyectos.\n* Explorar nuevas formas de desarrollar soluciones: descubrir qué es el vibe coding y cómo la IA generativa puede integrarse en procesos de investigación, análisis de datos y desarrollo de aplicaciones.\n* Reflexionar sobre los desafíos de estas tecnologías: conversar sobre datos sensibles, calidad del software, autonomía tecnológica, reproducibilidad y sostenibilidad.\n\nLa idea es que te lleves nuevas preguntas, ideas para explorar y contactos para seguir aprendiendo y construyendo en comunidad.\n\n💜 No necesitás ser especialista ni traer una computadora. La charla es introductoria y está abierta a personas de distintos ámbitos y niveles de experiencia, incluso si todavía no trabajás con R.\n\nAdemás, habrá un espacio de intercambio para conocernos, compartir experiencias y pensar posibles colaboraciones.\n\nArma tu 2027 con la comunidad. Cerramos el año conectando iniciativas y empezamos a imaginar qué queremos construir juntos.\n\n📅 Fecha: martes 1 de diciembre de 2026\n🕕 Horario: 18:00 a 20:00 h\n📍 Modalidad: presencial\n📌 Lugar: UMET (Aula Magna)\n🎚️ Nivel: Introductorio (con algo de curiosidad alcanza)\n✅Requisitos: Ganas de encontrarte con la comunidad 😉\n\n**Organizan**\n\n* RLadies Buenos Aires\n* R en Buenos Aires\n* Núcleo de Innovación Social (NIS)",
-    "status": "ACTIVE",
+    "status": "PAST",
     "dateTime": "2026-12-01T18:00:00-03:00",
     "duration": "PT2H",
     "eventUrl": "https://www.meetup.com/rladies-buenos-aires/events/317459437/",
@@ -175,11 +175,24 @@
       "thumbUrl": "https://secure.meetupstatic.com/photos/event/d/a/c/c/thumb_537176012.jpeg"
     },
     "rsvps": {
-      "yesCount": 13,
+      "yesCount": 15,
       "waitlistCount": 0,
-      "totalCount": 13
+      "totalCount": 15
     },
-    "venues": [],
+    "venues": [
+      {
+        "id": "28513795",
+        "name": "Sarmiento 2037",
+        "address": "Sarmiento 2037, C1044 AAE, Cdad. Autónoma de Buenos Aires, Argentina",
+        "city": "AAE",
+        "state": "",
+        "country": "ar",
+        "lat": -34.6055,
+        "lon": -58.3959,
+        "postalCode": "C1044",
+        "venueType": ""
+      }
+    ],
     "group": {
       "name": "R-Ladies Buenos Aires",
       "urlname": "rladies-buenos-aires"
