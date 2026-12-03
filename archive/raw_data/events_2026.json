@@ -1,5 +1,45 @@
 [
   {
+    "id": "317595663",
+    "title": "6º Meetup Virtual R_Ladies Salvador",
+    "description": "Olá, pessoal! 🌐💜\n\n📣 Participe do Minicurso de Introdução ao R! 📊\n\nVocê está pronto para dar os primeiros passos no emocionante mundo da análise de dados? O Minicurso de Introdução ao R é a sua oportunidade perfeita para começar 💜\n\n🌐 Introdução ao R: Descubra por que o R é uma das linguagens mais poderosas para análise de dados. Aprenda a instalar, configurar e começar a usar o R para resolver problemas reais.\n\n📈 Manipulação de Dados: Dominar a manipulação de dados é fundamental para qualquer analista de dados. Neste minicurso, você aprenderá técnicas essenciais para importar, limpar e transformar dados de forma eficaz utilizando o #tidyverse.\n\n🗓️ Quando: 19/12/2026 das 14h00 às 18h00\n\n📍 **Faça sua inscrição no link a seguir!** 😉\n\n**[Link inscrição](https://forms.gle/gbnDbktg1ZdmG8vWA)**\n\nProjeto de Extensão: Diversidade de gênero no aprendizado do R\n\n🎓 Tainara Vitória é estudante do Bacharelado em Estatística da Universidade Federal da Bahia (UFBA) e atua como Diretora-Geral da Liga de Inteligência Artificial e Otimização da UFBA. Ela também integra a Diretoria Executiva da StatWeek, contribuindo para iniciativas de valorização, divulgação e fortalecimento da Estatística e de suas aplicações.\n\n💡 Não é necessário experiência anterior em programação ou análise de dados. Este minicurso é perfeito para iniciantes!\n\n🚀 Prepare-se para decolar em sua jornada de análise de dados com o R!\n\n📝 Inscrições abertas agora. Vagas limitadas! Garanta o seu lugar. Acesse o [link de inscrição](https://forms.gle/gbnDbktg1ZdmG8vWA).\n\nNão perca esta oportunidade de adquirir habilidades valiosas em análise de dados com R. Junte-se a nós e comece a transformar dados em insights!\n.\n.\n.\n.\n#rladies\n#rladiessalvador\n#rladiesglobal\n#rstat\n#ggplot2\n#juntassomosmaisfortes\n#mulheresnaciencia\n#mulheresnaestatistica\n#mulheresnacomputação\n#programação\n#science\n#datascience\n#cienciadedados\n#estatistica\n#informatica\n#womanpower\n#Shiny",
+    "status": "ACTIVE",
+    "dateTime": "2026-12-19T14:00:00-03:00",
+    "duration": "PT4H",
+    "eventUrl": "https://www.meetup.com/rladies-salvador/events/317595663/",
+    "featuredEventPhoto": {
+      "id": "537395900",
+      "baseUrl": "https://secure-content.meetupstatic.com/images/classic-events/",
+      "highResUrl": "https://secure.meetupstatic.com/photos/event/8/c/3/c/highres_537395900.jpeg",
+      "standardUrl": "https://secure.meetupstatic.com/photos/event/8/c/3/c/600_537395900.jpeg",
+      "thumbUrl": "https://secure.meetupstatic.com/photos/event/8/c/3/c/thumb_537395900.jpeg"
+    },
+    "rsvps": {
+      "yesCount": 4,
+      "waitlistCount": 0,
+      "totalCount": 4
+    },
+    "venues": [
+      {
+        "id": "26906060",
+        "name": "Online event",
+        "address": "",
+        "city": "",
+        "state": "",
+        "country": "",
+        "lat": -8.5211,
+        "lon": 179.1962,
+        "postalCode": "",
+        "venueType": "online"
+      }
+    ],
+    "group": {
+      "name": "R-Ladies Salvador",
+      "urlname": "rladies-salvador"
+    },
+    "createdTime": "2026-11-26T12:26:54-05:00"
+  },
+  {
     "id": "317475568",
     "title": "Advent of Code Sharing Session",
     "description": "We'll be sharing our solutions to Advent of Code https://adventofcode.com this year - you are welcome to do one or more of the puzzles and share your solution or attempt at the event or hang out and see how others have solved things!\n\nMany of us have never participated in Advent of Code before, so some things to know:\n\\- they start Dec 1\n\\- the puzzles increase in difficulty each day\n\\- they are designed to be solved in the programming language of your choice \\- we suggest R of course\\, but would love to see other solutions if that's what you want to do\\!",
@@ -129,15 +169,15 @@
     "id": "317373503",
     "title": "Hacking GenAI usage amongst Hackathon goers in a Hackathon (aka Hack-ception)",
     "description": "Hackathons have always been a place of chaos, trials, and big dreams. Even more so, it has been proven time and again to be a fantastic tool for learning through implementation. How has this changed with the rapid increase in using AI? What does cross-checking and validation of a generated output look like? Using R for data analysis, we studied how, when, and why participants used generative AI tools in their projects at the BioIT hackathon earlier this year. This talk shares what we observed and learned.",
-    "status": "ACTIVE",
+    "status": "PAST",
     "dateTime": "2026-12-02T12:00:00-05:00",
     "duration": "PT1H",
     "eventUrl": "https://www.meetup.com/rladies-philly/events/317373503/",
     "featuredEventPhoto": {},
     "rsvps": {
-      "yesCount": 12,
+      "yesCount": 14,
       "waitlistCount": 0,
-      "totalCount": 12
+      "totalCount": 14
     },
     "venues": [
       {
