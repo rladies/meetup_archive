@@ -15,9 +15,9 @@
       "thumbUrl": "https://secure.meetupstatic.com/photos/event/8/c/3/c/thumb_537395900.jpeg"
     },
     "rsvps": {
-      "yesCount": 6,
+      "yesCount": 8,
       "waitlistCount": 0,
-      "totalCount": 6
+      "totalCount": 8
     },
     "venues": [
       {
@@ -38,6 +38,46 @@
       "urlname": "rladies-salvador"
     },
     "createdTime": "2026-11-26T12:26:54-05:00"
+  },
+  {
+    "id": "317703666",
+    "title": "Winter Get-together with RLadies+",
+    "description": "For our last event of the year, we warmly invite you to a community meetup at the Art Advent Christmas Market. We look forward to catching up with our members, meeting new faces, and celebrating the festive season together with a warm drink!\n\nAs we promote diversity and inclusion in the R community, we welcome all gender identities and all skill levels in R to our events!\n\n**Date and Time**\n16 Dec 2026 (Wed), 17:00–18:00\n\n**Location**\nArt Advent Christmas Market\nKarlsplatz, 1040 Vienna\n\nWe will share the exact meeting point (near the market) when it is closer to the event. If you join after 17:00 on that day, feel free to drop a message in the event chat and we will help you find us.",
+    "status": "ACTIVE",
+    "dateTime": "2026-12-16T17:00:00+01:00",
+    "duration": "PT1H",
+    "eventUrl": "https://www.meetup.com/rladies-vienna/events/317703666/",
+    "featuredEventPhoto": {
+      "id": "537420887",
+      "baseUrl": "https://secure-content.meetupstatic.com/images/classic-events/",
+      "highResUrl": "https://secure.meetupstatic.com/photos/event/3/7/7/highres_537420887.jpeg",
+      "standardUrl": "https://secure.meetupstatic.com/photos/event/3/7/7/600_537420887.jpeg",
+      "thumbUrl": "https://secure.meetupstatic.com/photos/event/3/7/7/thumb_537420887.jpeg"
+    },
+    "rsvps": {
+      "yesCount": 3,
+      "waitlistCount": 0,
+      "totalCount": 3
+    },
+    "venues": [
+      {
+        "id": "28520785",
+        "name": "ART ADVENT Christmas Market",
+        "address": "Karlsplatz 13, 1040 Wien, Austria",
+        "city": "Wien",
+        "state": "",
+        "country": "at",
+        "lat": 48.1993,
+        "lon": 16.3707,
+        "postalCode": "1040",
+        "venueType": ""
+      }
+    ],
+    "group": {
+      "name": "RLadies+ Vienna",
+      "urlname": "rladies-vienna"
+    },
+    "createdTime": "2026-12-04T11:49:12-05:00"
   },
   {
     "id": "317686626",
@@ -157,7 +197,7 @@
     "id": "316973463",
     "title": "Coder en SHS à l'heure de l'IA : quels parcours et quels tournants ?",
     "description": "Le thème de cette séance sera le suivant :\n\n**\"Coder sous R en SHS : transmission d'un apprentissage de R en mutation\"**\n\nTable ronde et échanges avec le public.\n\nAnimatrices : Dina Santos Araujo & Maelle Amand\n\nDate : vendredi 4 décembre 2026 de 17:00-18:30\n\nLieu : salle de formation BU droit, Limoges (rez de jardin).\n\nPour nous suivre en ligne : https://bbb.unilim.fr/b/rooms/4qc-idv-2v3-3rd/join\n\nSuivi d'un échange autour d'un verre au marché des jacobins : [16 Rue des Sœurs de la Rivière, 87000 Limoges](https://www.google.com/maps/place//data=!4m2!3m1!1s0x47f93512c98217f3:0x3fe6393af63e999d?sa=X&ved=1t:8290&ictx=111)",
-    "status": "ACTIVE",
+    "status": "PAST",
     "dateTime": "2026-12-04T17:00:00+01:00",
     "duration": "PT2H",
     "eventUrl": "https://www.meetup.com/rladies-limoges/events/316973463/",
@@ -249,9 +289,9 @@
       "thumbUrl": "https://secure.meetupstatic.com/photos/event/d/a/c/c/thumb_537176012.jpeg"
     },
     "rsvps": {
-      "yesCount": 15,
+      "yesCount": 14,
       "waitlistCount": 0,
-      "totalCount": 15
+      "totalCount": 14
     },
     "venues": [
       {
