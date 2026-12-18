@@ -1,5 +1,45 @@
 [
   {
+    "id": "317868414",
+    "title": "Learning to use AI in Positron",
+    "description": "Bring your laptops (as is becoming usual for us!) and let's play around with AI in Positron. You're going to want to download Positron ahead of time: https://positron.posit.co/download.html\n\nBring your questions about how to use AI! We may not all know how to use it yet, but we'll try some things and learn together.",
+    "status": "ACTIVE",
+    "dateTime": "2027-02-08T17:00:00-08:00",
+    "duration": "PT2H",
+    "eventUrl": "https://www.meetup.com/rladies-pdx/events/317868414/",
+    "featuredEventPhoto": {
+      "id": "537624590",
+      "baseUrl": "https://secure-content.meetupstatic.com/images/classic-events/",
+      "highResUrl": "https://secure.meetupstatic.com/photos/event/6/0/0/e/highres_537624590.jpeg",
+      "standardUrl": "https://secure.meetupstatic.com/photos/event/6/0/0/e/600_537624590.jpeg",
+      "thumbUrl": "https://secure.meetupstatic.com/photos/event/6/0/0/e/thumb_537624590.jpeg"
+    },
+    "rsvps": {
+      "yesCount": 5,
+      "waitlistCount": 0,
+      "totalCount": 5
+    },
+    "venues": [
+      {
+        "id": "28542469",
+        "name": "Steeplejack Brewing Company",
+        "address": "2400 NE Broadway, Portland, OR 97232, USA",
+        "city": "Portland",
+        "state": "OR",
+        "country": "us",
+        "lat": 45.5349,
+        "lon": -122.6408,
+        "postalCode": "97232",
+        "venueType": ""
+      }
+    ],
+    "group": {
+      "name": "R-Ladies PDX",
+      "urlname": "rladies-pdx"
+    },
+    "createdTime": "2026-12-17T20:30:35-05:00"
+  },
+  {
     "id": "317123277",
     "title": "Developing your data visualisation skills in ggplot2",
     "description": "In this session, we’ll be working through the process of developing a visualisation in ggplot2. We’ll start with a brand new dataset and create some exploratory plots; sketch out some ideas and decide what we want to communicate; build a basic plot in ggplot2; and then refine our chart to create something that’s artistic and aesthetic, yet effective. Some basic knowledge of the tidyverse will be helpful, but all of the code in this session will be explained and made available afterwards.",
