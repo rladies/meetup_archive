@@ -15,9 +15,9 @@
       "thumbUrl": "https://secure.meetupstatic.com/photos/event/4/f/8/3/thumb_494000355.jpeg"
     },
     "rsvps": {
-      "yesCount": 49,
+      "yesCount": 36,
       "waitlistCount": 0,
-      "totalCount": 49
+      "totalCount": 36
     },
     "venues": [
       {
@@ -36,7 +36,8 @@
     "group": {
       "name": "R-Ladies Colombo",
       "urlname": "rladies-colombo"
-    }
+    },
+    "createdTime": "2020-12-18T22:18:20-05:00"
   },
   {
     "id": "282748888",
@@ -54,9 +55,9 @@
       "thumbUrl": "https://secure.meetupstatic.com/photos/event/3/d/5/b/thumb_500895707.jpeg"
     },
     "rsvps": {
-      "yesCount": 26,
+      "yesCount": 24,
       "waitlistCount": 0,
-      "totalCount": 26
+      "totalCount": 24
     },
     "venues": [
       {
@@ -75,7 +76,8 @@
     "group": {
       "name": "R-Ladies Colombo",
       "urlname": "rladies-colombo"
-    }
+    },
+    "createdTime": "2021-12-18T00:15:25-05:00"
   },
   {
     "id": "277480335",
@@ -93,9 +95,9 @@
       "thumbUrl": "https://secure.meetupstatic.com/photos/event/4/a/9/8/thumb_495619096.jpeg"
     },
     "rsvps": {
-      "yesCount": 51,
+      "yesCount": 44,
       "waitlistCount": 0,
-      "totalCount": 51
+      "totalCount": 44
     },
     "venues": [
       {
@@ -114,7 +116,8 @@
     "group": {
       "name": "R-Ladies Colombo",
       "urlname": "rladies-colombo"
-    }
+    },
+    "createdTime": "2021-04-09T23:03:13-04:00"
   },
   {
     "id": "276769775",
@@ -132,9 +135,9 @@
       "thumbUrl": "https://secure.meetupstatic.com/photos/event/9/1/9/f/thumb_495037279.jpeg"
     },
     "rsvps": {
-      "yesCount": 89,
+      "yesCount": 76,
       "waitlistCount": 0,
-      "totalCount": 89
+      "totalCount": 76
     },
     "venues": [
       {
@@ -153,7 +156,8 @@
     "group": {
       "name": "R-Ladies Colombo",
       "urlname": "rladies-colombo"
-    }
+    },
+    "createdTime": "2021-03-05T21:56:18-05:00"
   },
   {
     "id": "276103634",
@@ -171,9 +175,9 @@
       "thumbUrl": "https://secure.meetupstatic.com/photos/event/d/6/1/2/thumb_494574802.jpeg"
     },
     "rsvps": {
-      "yesCount": 49,
+      "yesCount": 41,
       "waitlistCount": 0,
-      "totalCount": 49
+      "totalCount": 41
     },
     "venues": [
       {
@@ -192,7 +196,8 @@
     "group": {
       "name": "R-Ladies Colombo",
       "urlname": "rladies-colombo"
-    }
+    },
+    "createdTime": "2021-02-01T05:49:57-05:00"
   },
   {
     "id": "275639176",
@@ -210,9 +215,9 @@
       "thumbUrl": "https://secure.meetupstatic.com/photos/event/7/c/0/d/thumb_494251757.jpeg"
     },
     "rsvps": {
-      "yesCount": 59,
+      "yesCount": 47,
       "waitlistCount": 0,
-      "totalCount": 59
+      "totalCount": 47
     },
     "venues": [
       {
@@ -231,7 +236,8 @@
     "group": {
       "name": "R-Ladies Colombo",
       "urlname": "rladies-colombo"
-    }
+    },
+    "createdTime": "2021-01-08T21:43:36-05:00"
   },
   {
     "id": "298707771",
@@ -270,6 +276,34 @@
     "group": {
       "name": "R-Ladies Colombo",
       "urlname": "rladies-colombo"
-    }
+    },
+    "createdTime": "2024-01-22T02:51:39-05:00"
+  },
+  {
+    "id": "312617598",
+    "title": "R-Kickstart Workshop",
+    "description": "**From DATA to Decisions with R**\n\n**Programme for 2026**\n\nThe goal of this series is to promote R beyond traditional use and to expand participants’ knowledge into new and emerging data science areas and modern coding styles.\n\nParticipation is free of charge; however, applicants will be selected following a review of applications. Passion for learning and giving back to the community matters to us.\n\n* R-Kickstart Workshop: 2025 December 30\n* Data Visualisation: 2026\n* Tidy Tools for Time Series Analysis in R: 2026\n#tidyverts\n* Tidy Modeling with R: 2026\n* 30 Day Data Visualisation Challenge: 2026\n* Natural Language Processing with R : 2026\nUnderstanding and analyzing human language using R\n* Modern R Workflow for Survival Analysis: 2026\nExplore techniques for modeling time-to-event data in R\n* Image Processing with R: 2026\nLearn how to manipulate, analyze, and extract insights from images using R",
+    "status": "PAST",
+    "dateTime": "2025-12-30T19:00:00+05:30",
+    "duration": "PT1H",
+    "eventUrl": "https://www.meetup.com/rladies-colombo/events/312617598/",
+    "featuredEventPhoto": {
+      "id": "531991122",
+      "baseUrl": "https://secure-content.meetupstatic.com/images/classic-events/",
+      "highResUrl": "https://secure.meetupstatic.com/photos/event/7/9/9/2/highres_531991122.jpeg",
+      "standardUrl": "https://secure.meetupstatic.com/photos/event/7/9/9/2/600_531991122.jpeg",
+      "thumbUrl": "https://secure.meetupstatic.com/photos/event/7/9/9/2/thumb_531991122.jpeg"
+    },
+    "rsvps": {
+      "yesCount": 2,
+      "waitlistCount": 0,
+      "totalCount": 2
+    },
+    "venues": [],
+    "group": {
+      "name": "R-Ladies Colombo",
+      "urlname": "rladies-colombo"
+    },
+    "createdTime": "2025-12-28T21:39:37-05:00"
   }
 ]
